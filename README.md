@@ -1,5 +1,7 @@
 # Rock Paper Scissors Game
 
+> This is an earlier version and is archived. The current game is [Stone, Scroll, Blade](https://github.com/Reilana/stone-scroll-blade).
+
 A fully accessible, interactive Rock Paper Scissors game built with HTML, CSS, and JavaScript. This project demonstrates modern web development practices including accessibility standards (WCAG 2.1), semantic HTML, and clean code organization.
 
 ## Project Overview
